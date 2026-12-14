@@ -1,0 +1,9 @@
+2026-12-14 18:18:33.900841: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-14 18:18:33.931835: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-14 18:18:34.614649: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Path to dataset files: /home/ahmedw/.cache/kagglehub/datasets/msambare/fer2013/versions/1
+2026-12-14 18:18:35.705684: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+Epoch 1/40
+404/404 - 53s - 130ms/step - accuracy: 0.2777 - loss: 1.8980 - val_accuracy: 0.2577 - val_loss: 1.8092 - learning_rate: 0.0010
+Epoch 2/40

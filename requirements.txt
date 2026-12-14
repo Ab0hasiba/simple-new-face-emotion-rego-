@@ -1,0 +1,7 @@
+opencv-python>=4.8,<5
+numpy
+scikit-learn
+Pillow
+tensorflow
+kagglehub
+requests
